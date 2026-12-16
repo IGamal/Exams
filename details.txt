@@ -1,0 +1,1 @@
+Full-stack Computerized Adaptive Testing (CAT) platform powered by 2PL/3PL Item Response Theory, Bayesian EAP estimation, Gemini AI tooling, proctoring, and bilingual EN/AR (RTL/LTR) workspaces — built with Laravel 13, PHP 8.3+, React 19, Inertia.js v3, Tailwind CSS v4, and KaTeX.
